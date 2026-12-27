@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Absolute Cinema</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">ABSOLUTE <span>CINEMA</span></div>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search favorite movies...">
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>My Favorite Movies</h1>
+        <p>जो फिल्में दिल और दिमाग पर राज करती हैं।</p>
+    </section>
+
+    <main class="movie-grid" id="movieGrid">
+        <!-- Movies will be injected by JS -->
+    </main>
+
+    <!-- Modal for Movie Details -->
+    <div class="modal-overlay" id="movieModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal">&times;</button>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
