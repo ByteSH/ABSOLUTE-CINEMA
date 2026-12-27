@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Absolute Cinema</title>
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
@@ -14,16 +13,22 @@
 
     <header class="navbar">
         <div class="logo">ABSOLUTE <span>CINEMA</span></div>
+
+        <nav class="filter-tabs" id="filterTabs">
+            <button class="tab-btn active" data-category="all">All</button>
+            <button class="tab-btn" data-category="movie">Movies</button>
+            <button class="tab-btn" data-category="series">Web Series</button>
+            <button class="tab-btn" data-category="music">Music</button>
+        </nav>
+
         <div class="search-box">
-            <input type="text" id="searchInput" placeholder="Search favorite movies...">
+            <input type="text" id="searchInput" placeholder="Search movies, series, music...">
         </div>
     </header>
 
-    <main class="movie-grid" id="movieGrid">
-        <!-- Movies will be injected by JS -->
-    </main>
+    <main class="movie-grid" id="movieGrid"></main>
 
-    <!-- Modal for Movie Details -->
+    <!-- Modal -->
     <div class="modal-overlay" id="movieModal">
         <div class="modal-content">
             <button class="close-btn" id="closeModal">&times;</button>
